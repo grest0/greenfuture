@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>GreenFuture</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<h1>🌍 GreenFuture</h1>
+<p>Salviamo il pianeta insieme</p>
+
+<button onclick="donate()">Dona 10€</button>
+
+<p id="msg"></p>
+
+<script src="app.js"></script>
+</body>
+</html>

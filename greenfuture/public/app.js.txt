@@ -1,0 +1,3 @@
+function donate() {
+  document.getElementById("msg").innerText =
+    "Grazie! Donazione simulata 🌱";
